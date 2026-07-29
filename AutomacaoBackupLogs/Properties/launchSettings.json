@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "AutomacaoBackupLogs": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
